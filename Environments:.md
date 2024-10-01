@@ -2,7 +2,7 @@
 The project has three environments: Local, Development, and Production. Each environment has its own purpose and is isolated from the others.
 
 ## Local environment 
-The goal of this environment is to allow each programmer to run the project on their own machine, enabling them to see the different changes they make. This environment requires prior configuration.
+The goal of this environment is to allow each programmer to run the project on their own machine, enabling them to see the different changes they make. This environment requires [prior configuration](https://github.com/BOD-Tech-Trend-Emporium/Backend/wiki/How-to-run:).
 
 The API runs on port 8082, and Swagger is available at http://localhost:8082/swagger/index.html. If you want to try the API, we recommend consulting the Postman documentation.
 
