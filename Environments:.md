@@ -10,7 +10,7 @@ The API runs on port 8082, and Swagger is available at http://localhost:8082/swa
 
 The goal of this environment is to upload all changes from the features that are developed. It includes CI/CD pipelines, where features can only be merged into the development branch if the tests pass successfully, allowing for deployment on Azure.
 
-In this environment, programmers and users do not need to worry about setting up a database or running API images, as the CI/CD process is fully automated. The machine hosts a development database container that stores all data, and the API runs continuously.
+In this environment, programmers and users do not need to worry about setting up a database or running API containers, as the CI/CD process is fully automated. The machine hosts a development database container that stores all data, and the API runs continuously.
 
 The CI process runs tests, measures code coverage, builds the image, and sends an email about the status. The CD process stops the API container, downloads the latest images from Docker Hub, removes outdated images, runs the new container, and sends an email about the status. You can view the results of this pipeline through GitHub Actions.
 
