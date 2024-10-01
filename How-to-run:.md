@@ -1,6 +1,6 @@
 # Overview 
 
-Firstly, the project was built using C#, .NET, and SQL Server. To run the project on your machine, it is recommended to install SQL Server Management Studio and Visual Studio. However, if you just want to see the endpoints and the functions already working, we recommend visiting the environment page where the API is running on Azure.
+Firstly, the project was built using C#, .NET, and SQL Server. To run the project on your machine, it is recommended to install SQL Server Management Studio and Visual Studio. However, if you just want to see the endpoints and the functions already working, we recommend visiting the (environment page)[https://github.com/BOD-Tech-Trend-Emporium/Backend/wiki/Environments:] where the API is running on Azure.
 
 ### Steps:
 1.	Create a database called TechTrendEmporium using SQL Server.
