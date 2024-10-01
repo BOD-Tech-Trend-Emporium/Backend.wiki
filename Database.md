@@ -18,6 +18,7 @@ Below is a list of the main tables in our database:
 ## Entity-Relationship Diagram (ERD)
 The entity-relationship diagram below illustrates the relationships between the tables in our database:
 
-![ER Diagram](https://github.com/user-attachments/assets/97f79edb-3a47-47e7-b02c-6e7f2cef0502)
+![Diagrama ER](https://github.com/user-attachments/assets/0011ee97-a44c-4deb-b0c0-0c9c148b877a)
+
 
 
