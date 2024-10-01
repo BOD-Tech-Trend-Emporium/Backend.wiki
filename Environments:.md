@@ -14,7 +14,7 @@ In this environment, programmers and users do not need to worry about setting up
 
 The CI process runs tests, measures code coverage, builds the image, and sends an email about the status. The CD process stops the API container, downloads the latest images from Docker Hub, removes outdated images, runs the new container, and sends an email about the status. You can view the results of this pipeline through GitHub Actions.
 
-As mentioned, the API has different image versions saved on Docker Hub under the name [oswe/tech-trend-emporium-api-develop](https://hub.docker.com/r/oswe/tech-trend-emporium-api-develop). 
+As mentioned, the API has different image versions saved on Docker Hub under the name [oswe/tech-trend-emporium-api-develop](https://hub.docker.com/r/oswe/tech-trend-emporium-api-develop/tags). 
 
 The development environment has its own Swagger interface for viewing all endpoints. You can access it at http://20.57.126.5:8081/swagger/index.html. The URL for making requests in development is http://20.57.126.5:8081/. We recommend checking Postman for examples of requests using this URL.
  
